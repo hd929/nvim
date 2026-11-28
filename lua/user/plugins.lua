@@ -411,6 +411,7 @@ lazy.setup({
     cmd = { "RenderMarkdown" },
     dependencies = { "nvim-treesitter/nvim-treesitter", "kyazdani42/nvim-web-devicons" },
     opts = {
+      restart_highlighter = true,
       heading = {
         sign = false,
       },
