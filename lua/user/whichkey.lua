@@ -48,6 +48,7 @@ which_key.add({
   { "<leader>f", "<cmd>lua require('telescope.builtin').find_files(require('telescope.themes').get_dropdown{previewer = false})<cr>", desc = "Find files" },
   { "<leader>F", "<cmd>Telescope live_grep theme=ivy<cr>", desc = "Find Text" },
   { "<leader>P", "<cmd>lua require('telescope').extensions.projects.projects()<cr>", desc = "Projects" },
+  { "<leader>m", "<cmd>RenderMarkdown toggle<cr>", desc = "Toggle Markdown Render" },
 
   -- AI / OpenCode
   { "<leader>a", group = "AI / OpenCode" },

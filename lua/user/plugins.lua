@@ -403,4 +403,25 @@ lazy.setup({
       require "user.opencode"
     end,
   },
+
+  -- Markdown Reading & Rendering
+  {
+    "MeanderingProgrammer/render-markdown.nvim",
+    ft = { "markdown" },
+    cmd = { "RenderMarkdown" },
+    dependencies = { "nvim-treesitter/nvim-treesitter", "kyazdani42/nvim-web-devicons" },
+    opts = {
+      heading = {
+        sign = false,
+      },
+      code = {
+        sign = false,
+        width = "block",
+        right_pad = 1,
+      },
+      checkbox = {
+        enabled = true,
+      },
+    },
+  },
 }, opts)
